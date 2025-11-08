@@ -1,0 +1,8 @@
+C:\Users\migue\Desktop\Repasoooo\Libreria\LibreriaMenu\bin\Debug\LibreriaMenu.exe.config
+C:\Users\migue\Desktop\Repasoooo\Libreria\LibreriaMenu\bin\Debug\LibreriaMenu.exe
+C:\Users\migue\Desktop\Repasoooo\Libreria\LibreriaMenu\bin\Debug\LibreriaMenu.pdb
+C:\Users\migue\Desktop\Repasoooo\Libreria\LibreriaMenu\obj\Debug\LibreriaMenu.csproj.AssemblyReference.cache
+C:\Users\migue\Desktop\Repasoooo\Libreria\LibreriaMenu\obj\Debug\LibreriaMenu.csproj.CoreCompileInputs.cache
+C:\Users\migue\Desktop\Repasoooo\Libreria\LibreriaMenu\obj\Debug\LibreriaMenu.exe
+C:\Users\migue\Desktop\Repasoooo\Libreria\LibreriaMenu\obj\Debug\LibreriaMenu.pdb
+C:\Users\migue\Desktop\Repasoooo\Libreria\LibreriaMenu\obj\Debug\LibreriaMenu.exe.config
